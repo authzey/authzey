@@ -1,0 +1,2 @@
+npx biome check --write .
+npx biome check .
